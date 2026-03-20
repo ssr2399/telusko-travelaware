@@ -1,0 +1,5 @@
+{
+  "name": "Telusko/TravelAware",
+  "description": "An AI assistant that helps people make safe travel decisions using messy real-world input about traffic, weather, and location.",
+  "requestFramePermissions": []
+}
